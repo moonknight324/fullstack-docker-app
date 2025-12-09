@@ -39,7 +39,7 @@ fullstack-docker-app/
 
 ---
 
-## **STEP 6: Verify Your Folder Structure**
+## STEP 6: Verify Your Folder Structure
 
 Your folder structure should now look like this:
 ```
